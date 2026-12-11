@@ -11,11 +11,11 @@ The band focuses on free form improvisation, creating a sound that is often desc
 
 Members are
 * Art Pratten - Pratt-a-various
-* Alex Schmoll - synths and effects 
-* Bernie Koenig - drums and vibes
-* Cailen Dye - bass and effects
-* Richard Moule - synthesizers, samplers, guitar pedals and effects
-* Warren Pratten - guitar and effects
+* Alex Schmoll - Sythesizers 
+* Bernie Koenig - Drums and vibes
+* Cailen Dye - Bass and effects
+* Richard Moule - Synthesizers, samplers, guitar pedals and effects
+* Warren Pratten - Guitar
 
 ---
 
